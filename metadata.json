@@ -1,0 +1,6 @@
+{
+  "name": "JSR AI Guide - Apna Jamshedpur",
+  "description": "Smart Hinglish AI city guide for Jamshedpur — explore Jubilee Park, Dimna Lake, Bistupur and Sakchi street food, RVSCET, NIT Jamshedpur, XLRI, and top fitness spots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
